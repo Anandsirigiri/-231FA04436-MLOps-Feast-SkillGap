@@ -1,0 +1,46 @@
+
+Â
+£
+skill_idrUnique identifier for a curriculum skill (e.g. S01, S02, ...) used as the join key for all skill-gap FeatureViews."skill_idJskill_gap_feature_store
+¹õÓØœÓ¹õÓØœÓ
+L
+.
+__dummy"
+__dummy_idJskill_gap_feature_store
+¹õÓ íÚ¹õÓ íÚ1"$b5b5def5-630b-4ab7-8625-f71705bcdd78*¹õÓøõ“2
+î
+skill_gap_featuresskill_gap_feature_storeskill_id"
+curriculum_hours"
+curriculum_coverage"
+industry_demand"
+	skill_gap"
+curriculum_coverage_norm"
+industry_demand_norm"
+demand_to_coverage_ratio"
+skill_gap_score"
+hours_per_demand_point"
+priority_flag2€ç„:ºevent_timestampZ!data/skill_gap_features.parquetŠ1feast.infra.offline_stores.file_source.FileSource¢skill_gap_sourceº›Engineered curriculum-industry skill-gap features, one row per skill, derived from the skill_gap_features.parquet file produced during feature engineering.’œ¹õÓ â¬Ğ"¹õÓ°ıÅ@RkEngineered features describing the gap between curriculum coverage and real industry demand for each skill.b
+skill_id’latest
+¹õÓàä¹õÓàäRš
+—
+,feast.infra.online_stores.sqlite.SqliteTable"g
+9/home/claude/feast_repo/feature_repo/data/online_store.db*skill_gap_feature_store_skill_gap_featuresbÔevent_timestampZ!data/skill_gap_features.parquetŠ1feast.infra.offline_stores.file_source.FileSource¢skill_gap_sourceªskill_gap_feature_storeº›Engineered curriculum-industry skill-gap features, one row per skill, derived from the skill_gap_features.parquet file produced during feature engineering.’œ¹õÓ â¬Ğ"¹õÓ°ıÅŠ9
+
+skill_gap_feature_store
+œ¹õÓàóµÒœ¹õÓàóµÒ’
+ş
+skill_gap_featuresskill_gap_feature_store"feature_view*
+î
+skill_gap_featuresskill_gap_feature_storeskill_id"
+curriculum_hours"
+curriculum_coverage"
+industry_demand"
+	skill_gap"
+curriculum_coverage_norm"
+industry_demand_norm"
+demand_to_coverage_ratio"
+skill_gap_score"
+hours_per_demand_point"
+priority_flag2€ç„:ºevent_timestampZ!data/skill_gap_features.parquetŠ1feast.infra.offline_stores.file_source.FileSource¢skill_gap_sourceº›Engineered curriculum-industry skill-gap features, one row per skill, derived from the skill_gap_features.parquet file produced during feature engineering.’œ¹õÓ â¬Ğ"¹õÓ°ıÅ@RkEngineered features describing the gap between curriculum coverage and real industry demand for each skill.b
+skill_id’latest
+¹õÓàä¹õÓàä2¹õÓØñŠB$f67b0fb0-2da4-41a0-b293-d5f95710cd0e
